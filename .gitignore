@@ -1,0 +1,24 @@
+# Carpetas que Unreal regenera
+Saved/
+Intermediate/
+DerivedDataCache/
+/Binaries/
+.vs/
+*.sln
+
+# Meta XR Simulator portable: se usa en local, no se sube (enunciado)
+meta_xr_simulator_windows_*/
+
+# Plugin Meta XR: solo hacen falta los .dll, no los intermedios ni los símbolos de depuración
+Plugins/*/Intermediate/
+*.pdb
+
+# Assets temporales de las pruebas automáticas
+Content/P4Tmp/
+
+# Restos de trabajo de los scripts generadores
+Tools/GeneradorPython/*.log
+Tools/GeneradorPython/*.txt
+Tools/GeneradorPython/*.bak
+Tools/GeneradorPython/__pycache__/
+Tools/GeneradorPython/wav/
